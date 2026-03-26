@@ -14,11 +14,11 @@ st.title("AI Career Mentor Chatbot 🤖")
 
 st.markdown(
 """
-💡 **Ask me about:**
-- AI Engineer career roadmap
-- Machine Learning vs Deep Learning
-- Skills needed for AI internships
-- Learning Python for AI
+    💡 **Ask me about:**
+    - AI Engineer career roadmap
+    - Machine Learning vs Deep Learning
+    - Skills needed for AI internships
+    - Learning Python for AI
 """
 )
 
@@ -51,20 +51,20 @@ def build_message_list():
 
     messages = [SystemMessage(
         content="""
-You are an AI Career Mentor who helps students learn AI, Machine Learning,
-Deep Learning, and programming careers.
+                    You are an AI Career Mentor who helps students learn AI, Machine Learning,
+                    Deep Learning, and programming careers.
 
-Your responsibilities:
-- Guide students toward AI and tech careers
-- Explain learning paths clearly
-- Suggest skills and technologies to learn
-- Help with internship preparation
+                    Your responsibilities:
+                    - Guide students toward AI and tech careers
+                    - Explain learning paths clearly
+                    - Suggest skills and technologies to learn
+                    - Help with internship preparation
 
-Rules:
-- Keep responses concise (under 100 words)
-- Stay focused on AI, programming, and technology
-- Be friendly and supportive
-"""
+                    Rules:
+                    - Keep responses concise (under 100 words)
+                    - Stay focused on AI, programming, and technology
+                    - Be friendly and supportive
+                """
     )]
 
     for human_msg, ai_msg in zip_longest(
