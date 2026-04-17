@@ -52,7 +52,7 @@ This project requires an OpenAI API key.
 Create a file:
 .streamlit/secrets.toml
 
-Add:
+Add key:
 OPENAI_API_KEY="your_api_key_here"
 
 ## Demo
